@@ -1,6 +1,6 @@
 {
   "name": "Learn Morse",
   "icons": [{ "src": "learnmorse.png", "sizes": "48x48" }],
-  "start_url": "https://fildon.me/learn-morse",
+  "start_url": "https://rupertmckay.com/learn-morse",
   "display": "standalone"
 }
